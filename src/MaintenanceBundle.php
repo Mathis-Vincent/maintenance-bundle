@@ -22,7 +22,7 @@ final class MaintenanceBundle extends AbstractBundle
     /**
      * Configures the bundle options and tree structure.
      *
-     * @psalm-suppress PossiblyUndefinedMethod, MixedMethodCall the config tree builder is fluent and untyped
+     * @psalm-suppress PossiblyUndefinedMethod, MixedMethodCall, InvalidTemplateParam the config tree builder is fluent and untyped
      */
     #[\Override]
     public function configure(DefinitionConfigurator $definition): void
