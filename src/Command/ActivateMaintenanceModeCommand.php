@@ -36,7 +36,8 @@ final class ActivateMaintenanceModeCommand extends Command
     protected function execute(InputInterface $input, OutputInterface $output): int
     {
         $io = new SymfonyStyle($input, $output);
-        $level = (string) $input->getArgument('level');
+        /** @var string $level */
+        $level = $input->getArgument('level');
 
         /** @var array{levels: array<string, mixed>} $config */
         $config = $this->params->get('maintenance.config');
